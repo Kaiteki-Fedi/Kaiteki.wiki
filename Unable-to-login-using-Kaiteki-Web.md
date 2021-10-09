@@ -1,0 +1,5 @@
+When your login fails with a generic "XMLHttpRequest error" it's worth looking into the web browser's console. It might mention something around the lines of:
+
+> Access to XMLHttpRequest at 'https://instance.example/api/signin' from origin 'https://craftplacer.moe' has been blocked by CORS policy.
+
+This means that the instance's web server is not configured to let your web browser send to that server while being on https://craftplacer.moe/. As this is a web browser security feature it won't be easily circumventable and it's easier to ask the instance owners to consider tweaking their web server settings.
