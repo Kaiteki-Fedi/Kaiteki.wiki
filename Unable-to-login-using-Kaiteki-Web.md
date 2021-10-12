@@ -2,4 +2,6 @@ When your login fails with a generic "XMLHttpRequest error" it's worth looking i
 
 > Access to XMLHttpRequest at 'https://instance.example/api/signin' from origin 'https://craftplacer.moe' has been blocked by CORS policy.
 
-This means that the instance's web server is not configured to let your web browser send to that server while being on https://craftplacer.moe/. As this is a web browser security feature it won't be easily circumventable and it's easier to ask the instance owners to consider tweaking their web server settings.
+This means that the instance's web server is not configured to let your web browser send to that server while being on https://craftplacer.moe/. This is because Kaiteki is sending requests to an endpoint only intended for the official frontend to use (Kaiteki currently doesn't implement OAuth etc.).
+
+As this is a web browser security feature it won't be easily circumventable and it's easier to ask the instance owners to consider tweaking their web server settings if Kaiteki Web *has* to work on the instance.
