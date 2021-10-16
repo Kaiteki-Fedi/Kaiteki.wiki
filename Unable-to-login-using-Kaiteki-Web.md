@@ -1,4 +1,8 @@
-When your login fails with a generic "XMLHttpRequest error" it's worth looking into the web browser's console. It might mention something around the lines of:
+When your login fails with a generic "XMLHttpRequest error" it's worth looking into the web browser's console.
+
+## Blocked by CORS on Misskey instances
+
+It might mention something around the lines of:
 
 > Access to XMLHttpRequest at 'https://instance.example/api/signin' from origin 'https://craftplacer.moe' has been blocked by CORS policy.
 
