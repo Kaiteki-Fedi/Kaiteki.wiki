@@ -2,7 +2,7 @@ When your login fails with a generic "XMLHttpRequest error" it's worth looking i
 
 ## Requests blocked by CORS
 
-Currently it most Misskey and Mastodon instances are rejecting requests on https://kaiteki.craftplacer.moe/ with messages like:
+Currently it most Misskey and Mastodon instances are rejecting requests on [kaiteki.craftplacer.moe](https://kaiteki.craftplacer.moe/) with messages like:
 
 > Access to XMLHttpRequest at 'https://instance.example/api/signin' from origin 'https://craftplacer.moe' has been blocked by CORS policy.
 
