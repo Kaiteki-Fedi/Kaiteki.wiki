@@ -1,5 +1,4 @@
 - [Home](Home)
-- [How to contribute](Contribute)
 
 ---
 
